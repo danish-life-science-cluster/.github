@@ -1,5 +1,5 @@
-# Danish Life Science Cluster
+# .github
 
-This is where Danish Life Science Cluster develops DLSC Dataspace, its platform for data and applications for the Danish life science ecosystem.
+The organization's public profile on GitHub. `profile/README.md` is shown on [github.com/danish-life-science-cluster](https://github.com/danish-life-science-cluster) to everyone, also people outside the organization, so it says nothing about the platform's inner workings.
 
-The repositories are private. To learn more about Danish Life Science Cluster, visit [danishlifesciencecluster.dk](https://danishlifesciencecluster.dk/).
+Changes go to `main` directly; the repository has no code or pipeline.
